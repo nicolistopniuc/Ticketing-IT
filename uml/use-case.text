@@ -1,0 +1,24 @@
+@startuml
+left to right direction
+actor "Utilizator" as U
+actor "Tehnician IT" as T
+rectangle "IT Ticketing System" {
+  usecase "Creare ticket" as A
+  usecase "Vizualizare ticket" as B
+  usecase "Urmărire status" as C
+  usecase "Vizualizare solicitări" as D
+  usecase "Actualizare status" as E
+  usecase "Rezolvare ticket" as F
+  usecase "Închidere ticket" as G
+  usecase "Notificare e-mail" as H
+}
+U --> A
+U --> B
+U --> C
+T --> D
+T --> E
+T --> F
+T --> G
+E ..> H : <<include>>
+G ..> H : <<include>>
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+start
+:Utilizator creează ticket;
+:Status = New;
+:Tehnician preia ticket-ul;
+:Status = In Progress;
+while (Problema este rezolvată?) is (Nu)
+  :Tehnician continuă analiza;
+endwhile (Da)
+:Status = Resolved;
+:Trimite notificare e-mail;
+:Tehnician închide ticket-ul;
+:Status = Closed;
+stop
+@enduml
