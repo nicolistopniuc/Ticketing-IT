@@ -1,0 +1,45 @@
+
+DOCUMENTAREA COMENZILOR GIT
+
+Proiect: Sistem simplu de ticketing IT
+Autor: Stopniuk Nicoli
+Grupa: P-2523
+
+1. git init
+Inițializează un repository Git local în folderul proiectului.
+
+2. git add .
+Adaugă toate fișierele proiectului pentru următoarea salvare.
+
+3. git config --global user.name "Stopniuk Nicoli"
+Configurează numele autorului.
+
+4. git config --global user.email "EMAIL"
+Configurează adresa de email a autorului.
+
+5. git commit -m "Initial project"
+Salvează prima versiune a proiectului.
+
+6. git branch -M main
+Setează numele ramurii principale la main.
+
+7. git remote add origin URL
+Conectează repository-ul local la repository-ul GitHub.
+
+8. git push -u origin main
+Încarcă fișierele proiectului pe GitHub.
+
+9. git status
+Verifică starea fișierelor și modificările.
+
+10. git log
+Afișează istoricul commit-urilor.
+
+11. git add .
+Adaugă modificările noi.
+
+12. git commit -m "Updated project"
+Salvează modificările într-un commit nou.
+
+13. git push
+Încarcă modificările pe GitHub.
